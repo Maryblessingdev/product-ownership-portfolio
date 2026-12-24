@@ -60,9 +60,11 @@ Non-functional requirements define the quality attributes and operational expect
 
 ---
 
-# 2. Epics, User Stories & Acceptance Criteria
+# 2. Epics, Features, User Stories & Acceptance Criteria
 
-## EP-01: Marketplace Landing Page
+## EP-01: Marketplace Discovery
+
+## Feature 01: Marketplace Landing Page
 
 ### US-001: View Marketplace Categories
 
@@ -113,7 +115,7 @@ As a marketplace user, I want to see personalised and timely discovery sections 
 
 ---
 
-## EP-02: Personalised Discovery – For You
+## Feature 02: Personalised Discovery – For You
 
 ### US-003: Receive Personalised Recommendations
 
@@ -187,7 +189,7 @@ As a marketplace user, I want to interact with recommended listings, so that I c
 
 ---
 
-## EP-03: Weekend Discovery – Happening This Weekend
+## Feature 03: Weekend Discovery – Happening This Weekend
 
 ### US-005: Discover Upcoming Weekend Activities
 
@@ -259,7 +261,9 @@ As a marketplace user, I want to explore the listings displayed under Happening 
 
 ---
 
-## EP-04: Inventory Search
+## EP-02: Search & Inventory Discovery
+
+## Feature 04: Inventory Search
 
 ### US-007: Search for Flights
 
@@ -435,7 +439,7 @@ As a marketplace user, I want to search for vacation rentals based on my stay re
 
 ---
 
-## EP-05: Search Results & Listing Details
+## Feature 05: Search Results & Listing Details
 
 ### US-014: View Search Results
 
@@ -491,7 +495,9 @@ As a marketplace user, I want to view detailed information about a listing, so t
 
 ---
 
-## EP-06: Booking Management
+## EP-03: Booking & Transaction Management
+
+## Feature 06: Booking Management
 
 ### US-016: Initiate a Booking
 
@@ -547,7 +553,7 @@ As a marketplace user, I want to review my booking details and total charges bef
 
 ---
 
-## EP-07: Payment Processing
+## Feature 07: Payment Processing
 
 ### US-018: Initiate Payment
 
@@ -613,7 +619,7 @@ As the marketplace system, I want to receive and process payment status updates 
 
 ---
 
-## EP-08: Booking Confirmation & History
+## Feature 08: Booking Confirmation & History
 
 ### US-020: Receive Booking Confirmation
 
