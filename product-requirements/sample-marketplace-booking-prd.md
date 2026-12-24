@@ -5,13 +5,23 @@
 |---|---|
 | Document Type | Product Requirements Document |
 | Product | Multi-Category Marketplace |
-| Version | 1.1 |
-| Status | Portfolio Sample |
+| Version | 1.2 |
+| Status | Portfolio Case Study |
 | Prepared by | Maryblessing Odinigwe |
 | Role | Product Owner |
 | Priority | High |
 
 ---
+
+## Portfolio Context
+
+This document is based on my professional experience contributing to the development of a real multi-category digital marketplace.
+
+The product capabilities, marketplace categories, discovery experiences, AI-powered personalisation concepts and booking workflows described in this PRD reflect product work I have been involved in.
+
+The document has been independently reconstructed and adapted for portfolio purposes. Requirements and supporting details have been generalised where necessary to protect confidential business information. It does not reproduce proprietary internal documentation, confidential technical specifications or approved company commitments.
+
+The requirements describe product capabilities and intended behaviour. They should not be interpreted as confirmation that every capability was fully implemented, released or available in production.
 
 ## 1. Product Overview
 
@@ -408,7 +418,7 @@ The backend shall provide APIs supporting discovery, personalisation and the boo
 | `/api/v1/payments/webhook` | POST | Receive payment updates |
 | `/api/v1/bookings/{id}/status` | GET | Retrieve booking status |
 
-*Note: These are illustrative endpoint proposals, not verified production APIs.*
+*Note: These are illustrative endpoint proposals, not verified production APIs or representations of the actual production API contracts*
 
 ### AI Recommendation Dependencies
 
@@ -511,9 +521,9 @@ Performance targets will be established following baseline measurement.
 
 ## Document Status
 
-**Version:** 1.1
+**Version:** 1.2
 
-**Status:** Portfolio Sample – Illustrative Product Requirements Document
+**Status:** Portfolio Case Study- Reconstructed from Professional Experience
 
 **Prepared by:** Maryblessing Odinigwe
 
