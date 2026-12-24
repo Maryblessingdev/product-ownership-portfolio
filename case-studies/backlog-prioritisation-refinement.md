@@ -6,7 +6,7 @@
 **Status:** Portfolio Sample  
 **Prepared By:** Maryblessing Odinigwe  
 **Role:** Product Owner  
-**Related Documents:** Marketplace PRD v1.1, Marketplace User Stories v1.1, Marketplace Product Roadmap v1.1
+**Related Documents:** Marketplace PRD v1.2, Marketplace User Stories v1.2, Marketplace Product Roadmap v1.2
 
 ---
 
