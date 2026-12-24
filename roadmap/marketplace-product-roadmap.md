@@ -6,15 +6,25 @@
 |---|---|
 | **Document Type** | Product Roadmap |
 | **Product** | AI-Powered Multi-Category Marketplace |
-| **Version** | 1.1 |
-| **Status** | Portfolio Sample |
+| **Version** | 1.2 |
+| **Status** | Portfolio Case Study |
 | **Prepared By** | Maryblessing Odinigwe |
 | **Role** | Product Owner |
-| **Related Documents** | Marketplace PRD v1.1; Marketplace User Stories & Acceptance Criteria v1.1 |
+| **Related Documents** | Marketplace PRD v1.2; Marketplace User Stories & Acceptance Criteria v1.2 |
 | **Roadmap Approach** | Outcome-Based Now–Next–Later |
 | **Last Updated** | December 2026 |
 
 ---
+
+## Portfolio Context
+
+This document is based on my professional experience contributing to the development of a real multi-category digital marketplace.
+
+The product capabilities, marketplace categories, discovery experiences, AI-powered personalisation concepts and booking workflows described in this PRD reflect product work I have been involved in.
+
+The document has been independently reconstructed and adapted for portfolio purposes. Requirements and supporting details have been generalised where necessary to protect confidential business information. It does not reproduce proprietary internal documentation, confidential technical specifications or approved company commitments.
+
+The requirements describe product capabilities and intended behaviour. They should not be interpreted as confirmation that every capability was fully implemented, released or available in production.
 
 ## 2. Product Vision
 
@@ -453,8 +463,8 @@ Material changes should be documented with their rationale and expected impact.
 | Field | Details |
 |---|---|
 | Document | AI-Powered Multi-Category Marketplace Product Roadmap |
-| Version | 1.1 |
-| Status | Portfolio Sample |
+| Version | 1.2 |
+| Status | Portfolio Case Study |
 | Prepared By | Maryblessing Odinigwe |
 | Role | Product Owner |
 | Last Updated | December 2026 |
