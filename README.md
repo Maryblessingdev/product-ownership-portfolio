@@ -17,10 +17,10 @@ I work at the intersection of business, technology, and user experience, helping
 
 ### Technical & Product Toolkit
 
-- Product Management: Microsoft Azure DevOps(Azure Boards)
-- Collaboration & Design: Miro, Figma
-- Technical: GitHub, REST APIs, JSON, API Documentation
-- Methodologies: Agile, Scrum, Kanban
+- **Product Management:** Microsoft Azure DevOps (Azure Boards)
+- **Collaboration & Design:** Miro, Figma
+- **Technical:** GitHub, REST APIs, JSON, API Documentation
+- **Methodologies:** Agile, Scrum, Kanban
 
 ### Portfolio & Projects
 
@@ -33,6 +33,31 @@ This repository showcases selected examples of my work and thinking across:
 - Product Case Studies
 - Agile Product Delivery
 
+#### Featured Project: Consumer Marketplace Booking Platform
+
+A multi-category consumer marketplace covering travel and lifestyle services, including flights, hotels, restaurants, nightlife, events, vacation packages and vacation rentals.
+
+The project demonstrates my experience translating product requirements into functional user experiences, structuring marketplace capabilities, and collaborating with engineering to deliver product solutions.
+
+**Product Focus:**
+- Marketplace discovery and personalised recommendations.
+- Search, filtering and listing experiences.
+- Saved listings and user engagement.
+- Booking workflows and booking management.
+- Transaction and booking confirmation experiences.
+
+**Project Deliverables:**
+- Product Requirements Document
+- User Stories & Acceptance Criteria
+- Product Roadmap
+- Working Marketplace Prototype
+
+**Explore the project:**
+
+- [View Live Marketplace Prototype](https://marketplace-prototype-sigma.vercel.app/)
+
+*Note: The prototype is a portfolio demonstration using simulated inventory and transaction outcomes. It does not process real payments or supplier bookings.*
+
 ### My Approach
 
 I believe great products are built through a combination of clear problem definition, thoughtful prioritisation, strong collaboration, and continuous improvement.
@@ -41,7 +66,5 @@ I'm particularly interested in building impactful digital products, solving real
 
 ### Let's Connect
 
-- LinkedIn: https://www.linkedin.com/in/maryblessing-odinigwe
-- Email: odinigwemary8@gmail.com
-
-
+- **LinkedIn:** [Maryblessing Odinigwe](https://www.linkedin.com/in/maryblessing-odinigwe)
+- **Email:** [odinigwemary8@gmail.com](mailto:odinigwemary8@gmail.com)
